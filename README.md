@@ -2,7 +2,7 @@
 
 I build things that live at the intersection of AI, hardware, and human experience.
 
-Been on Github since I was 8 years old!
+Been on Github since I was 10 years old!
 
 ## What I'm Working On
 
